@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="240" viewBox="0 0 500 240" role="img" aria-labelledby="rf-langs-t rf-langs-d">
 <title id="rf-langs-t">Most Used Languages</title>
-<desc id="rf-langs-d">TypeScript 47.8%, Go 19.3%, PHP 14.6%, Blade 5.1%, JavaScript 5.1%, CSS 4.5%, Swift 1.1%, PLpgSQL 0.4%, Other 2.1%</desc>
+<desc id="rf-langs-d">TypeScript 47.8%, Go 19.3%, PHP 14.6%, JavaScript 5.1%, Blade 5.1%, CSS 4.5%, Swift 1.1%, PLpgSQL 0.4%, Other 2.1%</desc>
 <style>svg{--bg1:#0d1117;--bg2:#161b2e;--border:#30363d;--title:#ff4d8d;--text:#e6edf3;--muted:#8b949e;--accent:#ff4d8d;--accent2:#7c5cff;--track:#21262d;--grid:#1f2633;}
 text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif;fill:var(--text)}
 .title{font-size:17px;font-weight:700;fill:var(--title)}
@@ -51,11 +51,11 @@ text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue'
   cx="104" cy="137" r="56" fill="none" stroke-width="18"
   stroke-dasharray="48.37 303.49" stroke-dashoffset="-236.10"
   transform="rotate(-90 104 137)"/>
-<circle class="seg" style="stroke:#f7523f;animation-delay:530ms"
+<circle class="seg" style="stroke:#f1e05a;animation-delay:530ms"
   cx="104" cy="137" r="56" fill="none" stroke-width="18"
   stroke-dasharray="14.94 336.91" stroke-dashoffset="-287.47"
   transform="rotate(-90 104 137)"/>
-<circle class="seg" style="stroke:#f1e05a;animation-delay:640ms"
+<circle class="seg" style="stroke:#f7523f;animation-delay:640ms"
   cx="104" cy="137" r="56" fill="none" stroke-width="18"
   stroke-dasharray="14.94 336.91" stroke-dashoffset="-305.41"
   transform="rotate(-90 104 137)"/>
@@ -101,18 +101,18 @@ text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue'
 <rect class="bar" x="256" y="121" width="18.3" height="3" rx="1.5" style="fill:#4F5D95;animation-delay:540ms"/>
 </g>
 <g class="fade" style="animation-delay:460ms">
-<circle cx="345" cy="108" r="5" style="fill:#f7523f"/>
-<text x="357" y="112" class="label" style="fill:var(--text)">Blade</text>
+<circle cx="345" cy="108" r="5" style="fill:#f1e05a"/>
+<text x="357" y="112" class="label" style="fill:var(--text)">JavaScript</text>
 <text x="357" y="126" class="sub" font-size="10.5">5.1%</text>
 <rect x="396" y="121" width="60" height="3" rx="1.5" style="fill:var(--track)"/>
-<rect class="bar" x="396" y="121" width="6.4" height="3" rx="1.5" style="fill:#f7523f;animation-delay:610ms"/>
+<rect class="bar" x="396" y="121" width="6.4" height="3" rx="1.5" style="fill:#f1e05a;animation-delay:610ms"/>
 </g>
 <g class="fade" style="animation-delay:530ms">
-<circle cx="205" cy="138" r="5" style="fill:#f1e05a"/>
-<text x="217" y="142" class="label" style="fill:var(--text)">JavaScript</text>
+<circle cx="205" cy="138" r="5" style="fill:#f7523f"/>
+<text x="217" y="142" class="label" style="fill:var(--text)">Blade</text>
 <text x="217" y="156" class="sub" font-size="10.5">5.1%</text>
 <rect x="256" y="151" width="60" height="3" rx="1.5" style="fill:var(--track)"/>
-<rect class="bar" x="256" y="151" width="6.4" height="3" rx="1.5" style="fill:#f1e05a;animation-delay:680ms"/>
+<rect class="bar" x="256" y="151" width="6.4" height="3" rx="1.5" style="fill:#f7523f;animation-delay:680ms"/>
 </g>
 <g class="fade" style="animation-delay:600ms">
 <circle cx="345" cy="138" r="5" style="fill:#663399"/>
