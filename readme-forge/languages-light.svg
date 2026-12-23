@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="240" viewBox="0 0 500 240" role="img" aria-labelledby="rf-langs-t rf-langs-d">
 <title id="rf-langs-t">Most Used Languages</title>
-<desc id="rf-langs-d">TypeScript 47.7%, Go 19.7%, PHP 14.5%, JavaScript 5%, Blade 5%, CSS 4.5%, Swift 1.1%, PLpgSQL 0.4%, Other 2.1%</desc>
+<desc id="rf-langs-d">TypeScript 47.6%, Go 19.7%, PHP 14.5%, JavaScript 5.1%, Blade 5%, CSS 4.5%, Swift 1.1%, PLpgSQL 0.4%, Other 2.1%</desc>
 <style>svg{--bg1:#ffffff;--bg2:#f4f1fb;--border:#d0d7de;--title:#d6336c;--text:#1f2328;--muted:#656d76;--accent:#d6336c;--accent2:#6741d9;--track:#eaeef2;--grid:#eef0f3;}
 text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif;fill:var(--text)}
 .title{font-size:17px;font-weight:700;fill:var(--title)}
@@ -41,19 +41,19 @@ text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue'
 <circle cx="104" cy="137" r="56" fill="none" style="stroke:var(--track)" stroke-width="18"/>
 <circle class="seg" style="stroke:#3178c6;animation-delay:200ms"
   cx="104" cy="137" r="56" fill="none" stroke-width="18"
-  stroke-dasharray="164.84 187.02" stroke-dashoffset="0.00"
+  stroke-dasharray="164.48 187.37" stroke-dashoffset="0.00"
   transform="rotate(-90 104 137)"/>
 <circle class="seg" style="stroke:#00ADD8;animation-delay:310ms"
   cx="104" cy="137" r="56" fill="none" stroke-width="18"
-  stroke-dasharray="66.32 285.54" stroke-dashoffset="-167.84"
+  stroke-dasharray="66.32 285.54" stroke-dashoffset="-167.48"
   transform="rotate(-90 104 137)"/>
 <circle class="seg" style="stroke:#4F5D95;animation-delay:420ms"
   cx="104" cy="137" r="56" fill="none" stroke-width="18"
-  stroke-dasharray="48.02 303.84" stroke-dashoffset="-237.15"
+  stroke-dasharray="48.02 303.84" stroke-dashoffset="-236.80"
   transform="rotate(-90 104 137)"/>
 <circle class="seg" style="stroke:#f1e05a;animation-delay:530ms"
   cx="104" cy="137" r="56" fill="none" stroke-width="18"
-  stroke-dasharray="14.59 337.27" stroke-dashoffset="-288.17"
+  stroke-dasharray="14.94 336.91" stroke-dashoffset="-287.82"
   transform="rotate(-90 104 137)"/>
 <circle class="seg" style="stroke:#f7523f;animation-delay:640ms"
   cx="104" cy="137" r="56" fill="none" stroke-width="18"
@@ -82,7 +82,7 @@ text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue'
 <g class="fade" style="animation-delay:250ms">
 <circle cx="205" cy="78" r="5" style="fill:#3178c6"/>
 <text x="217" y="82" class="label" style="fill:var(--text)">TypeScript</text>
-<text x="217" y="96" class="sub" font-size="10.5">47.7%</text>
+<text x="217" y="96" class="sub" font-size="10.5">47.6%</text>
 <rect x="256" y="91" width="60" height="3" rx="1.5" style="fill:var(--track)"/>
 <rect class="bar" x="256" y="91" width="60.0" height="3" rx="1.5" style="fill:#3178c6;animation-delay:400ms"/>
 </g>
@@ -98,14 +98,14 @@ text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue'
 <text x="217" y="112" class="label" style="fill:var(--text)">PHP</text>
 <text x="217" y="126" class="sub" font-size="10.5">14.5%</text>
 <rect x="256" y="121" width="60" height="3" rx="1.5" style="fill:var(--track)"/>
-<rect class="bar" x="256" y="121" width="18.2" height="3" rx="1.5" style="fill:#4F5D95;animation-delay:540ms"/>
+<rect class="bar" x="256" y="121" width="18.3" height="3" rx="1.5" style="fill:#4F5D95;animation-delay:540ms"/>
 </g>
 <g class="fade" style="animation-delay:460ms">
 <circle cx="345" cy="108" r="5" style="fill:#f1e05a"/>
 <text x="357" y="112" class="label" style="fill:var(--text)">JavaScript</text>
-<text x="357" y="126" class="sub" font-size="10.5">5.0%</text>
+<text x="357" y="126" class="sub" font-size="10.5">5.1%</text>
 <rect x="396" y="121" width="60" height="3" rx="1.5" style="fill:var(--track)"/>
-<rect class="bar" x="396" y="121" width="6.3" height="3" rx="1.5" style="fill:#f1e05a;animation-delay:610ms"/>
+<rect class="bar" x="396" y="121" width="6.4" height="3" rx="1.5" style="fill:#f1e05a;animation-delay:610ms"/>
 </g>
 <g class="fade" style="animation-delay:530ms">
 <circle cx="205" cy="138" r="5" style="fill:#f7523f"/>
